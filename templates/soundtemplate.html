@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+    <!--HOME PAGE is Index-->
+<head>
+    <meta charset="utf-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chase Harvey: Sound Title</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<style>
+    th {
+  text-align: left;
+}
+</style>
+<body> 
+    <!-- command slash is comment, big box -->
+    
+    <div id="mainbox">
+        <div id="menu">
+
+            <div id="name">
+                <a href="../index.html">Chase Harvey</a>
+            </div>
+
+        <!-- FILM -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="film-list">
+                    Film
+                </button>
+
+                <div class="dropdown" id="film-list" hidden>
+                    <a href="../film-htmls/cruising-coordinates.html">Cruising Coordindates</a>
+                    <a href="../film-htmls/boperator.html">boperator</a>
+                    <a href="../film-htmls/queer-idyll.html">Queer Idyll</a>
+                    <a href="../film-htmls/hanover-idyll-two.html">Hanover Idyll 2</a>
+                    <a href="../film-htmls/hanover-idyll-one.html">Hanover Idyll 1</a>
+                </div>
+            </div>
+
+        <!-- MUSIC -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="music-list">
+                    Music
+                </button>
+                <div class="dropdown" id="music-list" hidden>
+                    <!-- Add music projects here -->
+                    <a href="../music-htmls/mwma.html">May We Meet Again</a>
+                    <a href="../music-htmls/wtfp.html">Water Trio for Percussion</a>
+                    <a href="../music-htmls/hydropsithurism.html">Hydropsithurism</a>
+                    <a href="../music-htmls/kneeling-dance.html">Kneeling Dance</a>
+                    <a href="../music-htmls/mechanism.html">Mechanism</a>
+                    <a href="../music-htmls/nautilusk.html">Nautilusk</a>
+                    <a href="../music-htmls/prelude-in-f-minor.html">Prelude in F minor</a>
+                    <a href="../music-htmls/migrants.html">Migrants</a>
+                    <a href="../music-htmls/travelers.html">Travelers</a>
+                    <a href="../music-htmls/eternal-memories.html">Eternal Memories</a>
+                    <a href="../music-htmls/returning-home.html">Returning Home</a>
+                </div>
+            </div>
+
+        <!-- FILM SCORING & SOUND DESIGN -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="sound-list">
+                    Sound for Film 
+                </button>
+
+<div class="dropdown" id="sound-list" hidden>
+                    <!-- Add sound projects here -->
+                    <a href="unknown-territory.html">Unknown Territory</a>
+                    <a href="honeypet.html">Honeypet</a>
+                    <a href="we-are-the-stars.html">We Are The Stars</a>
+                    <a href="the-pain-of-my-mother.html">The Pain of My Mother</a>
+                    <a href="munchiez.html">Munchiez</a>
+                    <a href="better-times.html">Better Times</a>
+                    <a href="shadows.html">Shadows</a>
+                    <a href="mov3865.html">Mov_3865.mp4</a>
+                </div>
+            </div>
+
+        <!-- PERFORMANCE -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="performance-list">
+                    Performance
+                </button>
+
+                <div class="dropdown" id="performance-list" hidden>
+                    <!-- Add performance projects here -->
+                    <a href="../performance-htmls/wind-ensemble.html">Wind Ensemble</a>
+                    <a href="../performance-htmls/chamber-percussion.html">Chamber Percussion</a>
+                    <a href="../performance-htmls/solo-percussion.html">Solo Percussion</a>
+                    <a href="../performance-htmls/tuba.html">Solo Tuba</a>
+                </div>
+            </div>
+
+        <!-- ABOUT -->
+
+            <div class="menu-section">
+                <a href="../about.html">About</a>
+            </div>
+
+        </div>
+
+       <!-- RIGHT CONTENT AREA -->
+
+        <main class="project-page">
+
+            <div class="video-container">
+                <!-- Vimeo iframe, use vimeo embed feature -->
+                 
+            </div>
+
+            <div class="project-text alltext">
+                <!-- Title and description -->
+                 <p>
+                    Music Title (year, TRT, orchestration)
+
+                    <br>
+                    <br>
+                    Information. Description.
+
+                 </p>
+            </div>
+
+            <div class="project-images">
+                <!-- Images -->
+                  <img src="../assets/images/.png"
+                    alt=""
+                    >
+                     <img src="../assets/images/.png"
+                    alt=""
+                    >
+                     <img src="../assets/images/.png"
+                    alt=""
+                    >
+            </div>
+
+            <div class="project-text alltext">
+                <!-- Performances -->
+                 <p>
+                    <table style="width:100%">
+                       
+                        <tr>
+                            <th colspan="2"><u>Screenings</u></th>
+                        </tr>
+                        <tr>
+                            <td>Month Year</td>
+                            <td>Place—City, Country</td>
+                        </tr>
+                       
+                    </table>
+                 </p>
+            </div>
+        </main>
+
+    </div>  
+
+<script>
+        const menuToggles = document.querySelectorAll(".menu-toggle");
+
+        // Prepare dropdowns for animation
+        menuToggles.forEach(function(toggle) {
+            const dropdown = document.getElementById(
+                toggle.getAttribute("aria-controls")
+            );
+
+            dropdown.hidden = false;
+            dropdown.classList.remove("open");
+            dropdown.inert = true;
+        });
+
+        menuToggles.forEach(function(toggle) {
+
+            toggle.addEventListener("click", function() {
+
+                const dropdown = document.getElementById(
+                    toggle.getAttribute("aria-controls")
+                );
+
+                const isOpen = dropdown.classList.contains("open");
+
+                // Close all dropdowns
+                menuToggles.forEach(function(otherToggle) {
+
+                    const otherDropdown = document.getElementById(
+                        otherToggle.getAttribute("aria-controls")
+                    );
+
+                    otherToggle.setAttribute("aria-expanded", "false");
+                    otherDropdown.classList.remove("open");
+                    otherDropdown.inert = true;
+
+                });
+
+                // Open selected dropdown if previously closed
+                if (!isOpen) {
+                    toggle.setAttribute("aria-expanded", "true");
+                    dropdown.classList.add("open");
+                    dropdown.inert = false;
+                }
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>

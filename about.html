@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chase Harvey: About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body> 
+    <!-- command slash is comment, big box -->
+    <div id="mainbox">
+        
+        <div id="menu">
+
+            <div id="name">
+                <a href="index.html">Chase Harvey</a>
+            </div>
+
+        <!-- FILM -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="film-list">
+                    Film
+                </button>
+
+                <div class="dropdown" id="film-list" hidden>
+                    <a href="cruising-coorindates.html">Cruising Coordindates</a>
+                    <a href="film-htmls/boperator.html">boperator</a>
+                    <a href="queer-idyll.html">Queer Idyll</a>
+                    <a href="hanover-idyll-two.html">Hanover Idyll 2</a>
+                    <a href="hanover-idyll-one.html">Hanover Idyll 1</a>
+                </div>
+            </div>
+
+        <!-- MUSIC -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="music-list">
+                    Music
+                </button>
+
+                <div class="dropdown" id="music-list" hidden>
+                    <!-- Add music projects here -->
+                    <a href="mwma.html">May We Meet Again</a>
+                    <a href="wtfp.html">Water Trio for Percussion</a>
+                    <a href="hydropsithurism.html">Hydropsithurism</a>
+                    <a href="kneeling-dance.html">Kneeling Dance</a>
+                    <a href="mechanism.html">Mechanism</a>
+                    <a href="nautilusk.html">Nautilusk</a>
+                    <a href="prelude-in-f-minor.html">Prelude in F minor</a>
+                    <a href="migrants.html">Migrants</a>
+                    <a href="travelers.html">Travelers</a>
+                    <a href="eternal-memories.html">Eternal Memories</a>
+                    <a href="returning-home.html">Returning Home</a>
+                </div>
+            </div>
+
+        <!-- FILM SCORING & SOUND DESIGN -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="sound-list">
+                    Sound for Film 
+                </button>
+
+                <div class="dropdown" id="sound-list" hidden>
+                    <!-- Add sound projects here -->
+                    <a href="unknown-territory.html">Unknown Territory</a>
+                    <a href="honeypet.html">Honeypet</a>
+                    <a href="we-are-the-stars.html">We Are The Stars</a>
+                    <a href="the-pain-of-my-mother.html">The Pain of My Mother</a>
+                    <a href="munchiez.html">Munchiez</a>
+                    <a href="better-times.html">Better Times</a>
+                    <a href="shadows.html">Shadows</a>
+                    <a href="mov3865.html">Mov_3865.mp4</a>
+                </div>
+            </div>
+
+        <!-- PERFORMANCE -->
+
+            <div class="menu-section">
+                <button class="menu-toggle"
+                        aria-expanded="false"
+                        aria-controls="performance-list">
+                    Performance
+                </button>
+
+                <div class="dropdown" id="performance-list" hidden>
+                    <!-- Add performance projects here -->
+                    <a href="wind-ensemble.html">Wind Ensemble</a>
+                    <a href="chamber-percussion.html">Chamber Percussion</a>
+                    <a href="solo-percussion.html">Solo Percussion</a>
+                    <a href="tuba.html">Solo Tuba</a>
+                </div>
+            </div>
+
+        <!-- ABOUT -->
+
+            <div class="menu-section">
+                <a href="about.html">About</a>
+            </div>
+
+        </div>
+        <!--INFO-->
+
+        <main class="about-page alltext">
+
+            <!-- TOP SECTION: TEXT LEFT, IMAGE RIGHT -->
+
+            <div class="about-top">
+
+                <div class="about-bio">
+                    <p>
+                        <b>Chase Harvey</b> (he/him) is a composer-performer-filmmaker whose practice emerges from listening before declaring. Drawing from his queer and rural identities, he shifts the emphasis from visibility to audibility, exploring how listening creates space to witness the disregarded, fragmented, and indirect. Through abstraction, his work explores the ethics of representation, questioning extraction, autoethnography, and the boundaries between documentation and transformation. 
+                        <br><br>
+                        He treats sound and film as two inseparable languages of rhythm, duration, and affect. His electronic compositions incorporate field recordings to envision physical worlds of sound, while his film editing operates as musical notation. His training as a tubist and percussionist instills a disciplined sensitivity to time, texture, and arrangement, informing a practice in which sound and image co-construct meaning.
+                        <br><br>
+                        He received his BA in Music and Senior Fellowship (specialized in film) from Dartmouth College in 2025. 
+                    </p>
+                </div>
+
+                <div class="about-image">
+                    <img src="assets/images/headshots/Harvey, Treehouse Still 2.jpg"
+                        alt="Black and white portrait of Chase leaning on his tuba.">
+                </div>
+
+            </div>
+
+            <!-- BOTTOM SECTION: TEXT BELOW BOTH -->
+
+            <div class="about-bottom">
+                <p>
+                    Contact:
+                    <br>
+                    chaseharvey2025(at)gmail.com
+                </p>
+            </div>
+
+        </main>
+
+
+    </div> <!--this is main box div-->
+    
+ <script>
+        const menuToggles = document.querySelectorAll(".menu-toggle");
+
+        // Prepare dropdowns for animation
+        menuToggles.forEach(function(toggle) {
+            const dropdown = document.getElementById(
+                toggle.getAttribute("aria-controls")
+            );
+
+            dropdown.hidden = false;
+            dropdown.classList.remove("open");
+            dropdown.inert = true;
+        });
+
+        menuToggles.forEach(function(toggle) {
+
+            toggle.addEventListener("click", function() {
+
+                const dropdown = document.getElementById(
+                    toggle.getAttribute("aria-controls")
+                );
+
+                const isOpen = dropdown.classList.contains("open");
+
+                // Close all dropdowns
+                menuToggles.forEach(function(otherToggle) {
+
+                    const otherDropdown = document.getElementById(
+                        otherToggle.getAttribute("aria-controls")
+                    );
+
+                    otherToggle.setAttribute("aria-expanded", "false");
+                    otherDropdown.classList.remove("open");
+                    otherDropdown.inert = true;
+
+                });
+
+                // Open selected dropdown if previously closed
+                if (!isOpen) {
+                    toggle.setAttribute("aria-expanded", "true");
+                    dropdown.classList.add("open");
+                    dropdown.inert = false;
+                }
+
+            });
+
+        });
+    </script>
+
+
+</body>
+</html>
